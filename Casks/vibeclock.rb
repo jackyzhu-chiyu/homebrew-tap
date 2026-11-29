@@ -1,6 +1,6 @@
 cask "vibeclock" do
-  version "1.1.0"
-  sha256 "a9745eb84e83606cb92d6b5fc62a8705f1a078e3588331f864ac55e3ed40a37f"
+  version "1.2.0"
+  sha256 "0e0243e8c65d91cc0f7a2438819cd40a0565cc607fb26e1755b127826806bdb7"
 
   url "https://github.com/jackyzhu-chiyu/VibeClock/releases/download/v#{version}/BJClockUsageBar-macOS-arm64.zip"
   name "VibeClock (BJClockUsageBar)"
